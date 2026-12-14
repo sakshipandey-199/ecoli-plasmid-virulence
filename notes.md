@@ -48,7 +48,7 @@ None, as this is a narrative review with no analysis methods of its own. Table 1
 - The paper puts colV/cvaC under serum resistance but only says it helps colonisation. Does it actually contribute to virulence, or does it just mark ColV plasmids?
 
 ## Paper 2
-**Citation:** Lian et al. 2025, "Convergence of plasmid-driven virulence and antibiotic resistance in Escherichia coli", Nature Communications, DOI: 10.1038/s41467-025-67202-9
+**Citation:** Lian et al. 2025, "Convergence of plasmid-driven virulence and antibiotic resistance in *Escherichia coli*", Nature Communications, DOI: 10.1038/s41467-025-67202-9
 
 **Link:** https://doi.org/10.1038/s41467-025-67202-9
 
