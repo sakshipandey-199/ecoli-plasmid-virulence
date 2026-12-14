@@ -15,12 +15,16 @@
 |------|----------|----------------------|------------|--------------|--------|----------|
 | *traT* | Serum resistance | Inhibition of the classical pathway of complement activity | Plasmid (part of the *tra* operon of the conjugative F plasmid). Also scored as a ColV-like plasmid virulence locus: >84% in clusters 3 and 6, 81% in cluster 4, 19% in cluster 5. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1 and section 5.4.1; Lian et al. 2025, Results | Why is it so rare in cluster 5? |
 | *iss* | Serum resistance | The protection factor against phagocytosis | Both: ColV-like plasmids and chromosomal genomic islands (Lian et al. 2025). Not stated in Sora et al. 2021. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction and Results | Does the plasmid copy differ from the chromosomal one? |
-| *colV*, *cvaC* | Serum resistance (listed in this category) | Factor facilitating colonisation | Not stated in this paper | NMEC, SEPEC, APEC | Sora 2021, Table 1 | Confirm in the ColV paper that these mark ColV plasmids |
-| *iuc*, *aer* | Iron uptake | Siderophore, acquisition of Fe2+ / 3+ in the host system | Plasmid (ColV and ColBM plasmids) | UPEC, APEC | Sora 2021, Table 1 and section 5.3.3 | Are *iuc* and *aer* the same system? |
-| *iroN* | Iron uptake | Siderophore receptor, use of Fe ions obtained from the body host | Plasmid (ColV and ColBM plasmids) or pathogenicity islands | UPEC, NMEC, SEPEC, APEC | Sora 2021, Table 1 and section 5.3.2 | How do I tell plasmid from island copies in my data? |
-| *sitA*, *sitB*, *sitC* | Iron uptake | Transportation of Fe, Mn | Not stated | UPEC, APEC | Sora 2021, Table 1 | Plasmid or chromosome? |
-| *kpsMII* (and *kpsMI-neuA*) | Serum resistance (capsule) | The protection factor against phagocytosis and the spreading factor | Not stated | NMEC, SEPEC | Sora 2021, Table 1 and section 5.4.3 | Plasmid or chromosome? |
-| *ompA* | Serum resistance (outer membrane protein) | Enable intracellular survival, evasion from the body's defence | Not stated | UPEC, NMEC | Sora 2021, Table 1 and section 5.4.2 | Plasmid or chromosome? |
+| *colV*, *cvaC* (*cvaABC*, *cvi*) | Serum resistance (listed in this category in Sora et al. 2021) | Factor facilitating colonisation | Plasmid: markers of ColV plasmids | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction | The two papers disagree: Sora et al. says it helps colonisation, Lian et al. says ColV production does not contribute to virulence. |
+| *iuc* (*iucABCD*, *iutA*), *aer* | Iron uptake (aerobactin) | Siderophore, acquisition of Fe2+ / 3+ in the host system | Both: Plasmid (ColV and ColBM plasmids) and chromosomal genomic islands | UPEC, APEC | Sora et al. 2021, Table 1 and section 5.3.3; Lian et al. 2025, Introduction | Are *iuc* and *aer* the same system? Lian et al. uses *iuc*/*iutA* only. |
+| *iroN* (*iroBCDEN*) | Iron uptake (salmochelin) | Siderophore receptor, use of Fe ions obtained from the body host | Both: Plasmid (ColV and ColBM plasmids) and chromosomal islands. Four intact chromosomal operons were 99.97% similar to a plasmid one, suggesting whole-operon swaps. | UPEC, NMEC, SEPEC, APEC | Sora et al. 2021, Table 1 and section 5.3.2; Lian et al. 2025, Results | How do I tell plasmid copies from chromosomal copies in my data? |
+| *sitABCD* | Iron and manganese uptake | Transportation of Fe, Mn | Both: ColV-like plasmids and chromosomal genomic islands. Four hybrid plasmid/chromosome versions found. | UPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction and Results | Do hybrid versions affect how I count hits? |
+| *kpsMII* (and *kpsMI-neuA*) | Serum resistance (capsule) | The protection factor against phagocytosis and the spreading factor | Not stated | NMEC, SEPEC | Sora et al. 2021, Table 1 and section 5.4.3; | Plasmid or chromosome? |
+| *ompA* | Serum resistance (outer membrane protein) | Enable intracellular survival, evasion from the body's defence | Not stated | UPEC, NMEC | Sora et al. 2021, Table 1 and section 5.4.2 | Plasmid or chromosome? Not the same as *ompT*. |
+| *shiF* | Iron uptake (aerobactin helper) | Helps with aerobactin secretion. | Both: ColV-like plasmids and chromosomal genomic islands | Not in Table 1 | Lian et al. 2025, Introduction | |
+| *hlyF* | Outer membrane vesicles | Increases the production of outer membrane vesicles. | ColV-like plasmid cargo. Chromosome not stated. | Not in Table 1 | Lian et al. 2025, Introduction | Is it also on the chromosome? |
+| *etsABC* | Transporter | An ABC transporter. | ColV-like plasmid cargo. Chromosome not stated. | Not in Table 1 | Lian et al. 2025, Introduction | What does it transport? |
+| *ompTp* (plasmid copy of *ompT*) | Resistance to host peptides | Plasmid-encoded protease that helped one ExPEC strain resist the human peptide LL-37. | Plasmid copy. Chromosomal copies (*ompT1*, *ompT2*) also exist. | Not in Table 1 | Lian et al. 2025, Results | How do I separate plasmid from chromosomal *ompT* hits? |
 
 **Terms I had to look up:**
 - **Bacteria and classification:** Commensal, Peritrichous flagella, Serogroup, Serotype, Pathotype, IPEC, ExPEC, UPEC, NMEC, SEPEC, APEC, MPEC, EPEC, EHEC, ETEC, EAEC, DAEC, EIEC
@@ -59,5 +63,41 @@ None, as this is a narrative review with no analysis methods of its own. Table 1
 
 **Genes mentioned:** See the gene table under Paper 1 (updated with this paper). 
 New rows added: shiF, hlyF, etsABC, ompTp.
+
+**Terms I had to look up:**
+- **Bacteria and classification:** Sequence Type (ST)
+- **Virulence Factors:** Colicin, Immunity proteins, Cargo gene
+- **Host defence and evasion:** Cathelicidin and LL-37
+- **Genetics and Plasmids:** ColV-like plasmid (ColVLP), Replicon and Replicon type, Incompatibility (Inc) group and IncF, Plasmid taxonomic unit (PTU), Co-integrate plasmid, Insertion sequence (IS26), Transposon, Integron, Mobile genetic element, Genomic island, Operon
+- **Antimicrobial resistance:** Colistin, mcr-1
+- **Bioinformatics tools and methods:** BLASTn, percent identity and alignment length, PlasmidFinder, PLSDB, ABRicate, Non-redundant dataset, ORF, Binary clustering, Manhattan distance, total within sum of squares, Cladogram
+
+(Definitions in glossary.md)
+
+**Methods worth borrowing:**
+- Data: PLSDB and NCBI RefSeq plasmids; keep only completely sequenced ones, remove incomplete ones with ambiguous nucleotides, and keep a non-redundant set
+- Gene detection: BLASTn at 90% identity and 95% alignment length; an operon counts as present only if all its genes are found
+- Defining ColV-like plasmids: more than one gene from at least four of six gene sets (Liu et al. 2018)
+- ABRicate v0.8.10 was used for PlasmidFinder replicons and ARG-ANNOT resistance genes (100% query length), not for virulence genes
+- Statistics: unpaired two-tailed t-test for resistance gene counts (I plan to compare with Mann-Whitney)
+ 
+**Questions / things I'm unsure about:**
+- ColV-like plasmids are defined by their virulence genes. How do I avoid circular reasoning when comparing groups?
+- Where do I get enough commensal-source plasmids, given the bias in these databases?
+- How should I handle chromosomal copies of the same genes in my limitations?
+- What identity and coverage cutoffs should I use, and how do I justify them?
+- What do clusters 3 and 6 (ColV) have that clusters 4 and 5 (ColM) lack?
+ 
+
+
+
+
+
+
+
+
+
+
+
 
   
