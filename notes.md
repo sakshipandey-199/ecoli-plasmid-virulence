@@ -30,7 +30,7 @@
 - **Bacteria and classification:** Commensal, Peritrichous flagella, Serogroup, Serotype, Pathotype, IPEC, ExPEC, UPEC, NMEC, SEPEC, APEC, MPEC, EPEC, EHEC, ETEC, EAEC, DAEC, EIEC
 - **Virulence Factors:** Virulence Factor, Siderophore, Biofilm
 - **Host defence and evasion:** Complement, Membrane attack complex, Serum resistance 
-- **Genetics and Plasmids:** Conjugative plasmid, ColV plasmid, pathogenicity island, horizontal gene transfer 
+- **Genetics and Plasmids:** Conjugative plasmid, ColV plasmid, Pathogenicity island, Horizontal gene transfer 
 - **Diseases:** Urinary Tract Infection (UTI), Pyelonephritis, Prostatitis, Biliary infection, Peritonitis, Bacteremia, Sepsis, Hemorrhagic colitis, Hemolytic uremic syndrome, Mastitis, Pyometra
 - **Antimicrobial resistance:** AMR, One Health
 
