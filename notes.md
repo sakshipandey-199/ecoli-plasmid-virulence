@@ -7,7 +7,7 @@
 
 **Main point:** *E. coli* is mostly commensal, but some strains are pathogenic and fall into pathotypes, either intestinal (IPEC) or extraintestinal (ExPEC). This review focuses on ExPEC, which cause infections like UTIs and sepsis, describes the virulence factors they use, and notes their growing antibiotic resistance.
 
-**Useful for my Project:** Useful because it groups serum resistance genes (traT, iss, CoIV) and says some iron-uptake genes are on CoIV plasmids."
+**Useful for my Project:** Useful because it groups serum resistance genes (traT, iss, CoIV) and says some iron-uptake genes are on CoIV plasmids.
 
 **Genes mentioned (name | function | plasmid or chromosome?):**
 
