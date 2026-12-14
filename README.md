@@ -1,4 +1,4 @@
-# ecoli-plasmid-virulence-
+# ecoli-plasmid-virulence
 Comparing virulence and serum-resistance genes on plasmids from pathogenic vs commensal E. coli
 
 **Question:** Do plasmids from pathogenic E.coli isolates carry more serum-resistance/virulence genes than plasmids from non-pathogenic strains?
