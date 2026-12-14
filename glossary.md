@@ -1,6 +1,6 @@
-#Glossary
+# Glossary
 
-##Bacteria and classification 
+## Bacteria and classification 
 
 **Commensal:** An organism that lives in or on a host without harming it. Most *E. coli* in the gut are commensal.
 
