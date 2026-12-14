@@ -20,23 +20,23 @@
 
 **NMEC:** Neonatal meningitis *E. coli*, an ExPEC group that causes meningitis in newborns. 
 
-**SEPEC:** Sepsis-associated E. coli, an ExPEC group isolated from bloodstream infections.
+**SEPEC:** Sepsis-associated *E. coli*, an ExPEC group isolated from bloodstream infections.
 
-**APEC:** Avian pathogenic E. coli, an ExPEC group that infects birds.
+**APEC:** Avian pathogenic *E. coli*, an ExPEC group that infects birds.
 
-**MPEC:** Mammary pathogenic E. coli, an ExPEC group linked to mastitis in animals.
+**MPEC:** Mammary pathogenic *E. coli*, an ExPEC group linked to mastitis in animals.
 
-**EPEC:** Enteropathogenic E. coli (IPEC), causes diarrhoea in children and animals.
+**EPEC:** Enteropathogenic *E. coli* (IPEC), causes diarrhoea in children and animals.
 
-**EHEC:** Enterohemorrhagic E. coli (IPEC), causes hemorrhagic colitis and hemolytic uremic syndrome.
+**EHEC:** Enterohemorrhagic *E. coli* (IPEC), causes hemorrhagic colitis and hemolytic uremic syndrome.
 
-**ETEC:** Enterotoxigenic E. coli (IPEC), the main cause of traveller's diarrhoea and of diarrhoea in pigs and cattle.
+**ETEC:** Enterotoxigenic *E. coli* (IPEC), the main cause of traveller's diarrhoea and of diarrhoea in pigs and cattle.
 
-**EAEC:** Enteroaggregative E. coli (IPEC), causes persistent diarrhoea in humans.
+**EAEC:** Enteroaggregative *E. coli* (IPEC), causes persistent diarrhoea in humans.
 
-**DAEC:** Diffusely adherent E. coli (IPEC), causes diarrhoea in children. The paper calls it a subclass of EAEC.
+**DAEC:** Diffusely adherent *E. coli* (IPEC), causes diarrhoea in children. The paper calls it a subclass of EAEC.
 
-**EIEC:** Enteroinvasive E. coli (IPEC), causes watery diarrhoea and dysentery.
+**EIEC:** Enteroinvasive *E. coli* (IPEC), causes watery diarrhoea and dysentery.
 
 ## Virulence factors
 
