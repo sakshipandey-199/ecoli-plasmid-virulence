@@ -13,8 +13,8 @@
 
 | Gene | Category | Function | Located on | ExPEC groups | Source | To check |
 |------|----------|----------------------|------------|--------------|--------|----------|
-| *traT* | Serum resistance | Inhibition of the classical pathway of complement activity | Plasmid (part of the *tra* operon of the conjugative F plasmid) | NMEC, SEPEC, APEC | Sora 2021, Table 1 and section 5.4.1 | Is it found on ColV plasmids too, or only F-type plasmids? |
-| *iss* | Serum resistance | The protection factor against phagocytosis | Not stated | NMEC, SEPEC, APEC | Sora 2021, Table 1 | Plasmid or chromosome? |
+| *traT* | Serum resistance | Inhibition of the classical pathway of complement activity | Plasmid (part of the *tra* operon of the conjugative F plasmid). Also scored as a ColV-like plasmid virulence locus: >84% in clusters 3 and 6, 81% in cluster 4, 19% in cluster 5. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1 and section 5.4.1; Lian et al. 2025, Results | Why is it so rare in cluster 5? |
+| *iss* | Serum resistance | The protection factor against phagocytosis | Both: ColV-like plasmids and chromosomal genomic islands (Lian et al. 2025). Not stated in Sora et al. 2021. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction and Results | Does the plasmid copy differ from the chromosomal one? |
 | *colV*, *cvaC* | Serum resistance (listed in this category) | Factor facilitating colonisation | Not stated in this paper | NMEC, SEPEC, APEC | Sora 2021, Table 1 | Confirm in the ColV paper that these mark ColV plasmids |
 | *iuc*, *aer* | Iron uptake | Siderophore, acquisition of Fe2+ / 3+ in the host system | Plasmid (ColV and ColBM plasmids) | UPEC, APEC | Sora 2021, Table 1 and section 5.3.3 | Are *iuc* and *aer* the same system? |
 | *iroN* | Iron uptake | Siderophore receptor, use of Fe ions obtained from the body host | Plasmid (ColV and ColBM plasmids) or pathogenicity islands | UPEC, NMEC, SEPEC, APEC | Sora 2021, Table 1 and section 5.3.2 | How do I tell plasmid from island copies in my data? |
@@ -42,3 +42,22 @@ None, as this is a narrative review with no analysis methods of its own. Table 1
 - iroN can be on ColV/ColBM plasmids or on pathogenicity islands. How do I tell which one I'm looking at in my data?
 - Table 1 lists which ExPEC group each gene is found in, but not how common the gene is. How often do commensal strains carry these genes? (This matters for my hypothesis.)
 - The paper puts colV/cvaC under serum resistance but only says it helps colonisation. Does it actually contribute to virulence, or does it just mark ColV plasmids?
+
+## Paper 2
+**Citation:** Lian et al. 2025, "Convergence of plasmid-driven virulence and antibiotic resistance in Escherichia coli", Nature Communications, DOI: 10.1038/s41467-025-67202-9
+
+**Link:** https://doi.org/10.1038/s41467-025-67202-9
+
+**Main point:** This paper studies ColV-like plasmids, which ExPEC strains carry, and how virulence and antibiotic resistance genes end up on the same plasmid. The authors grouped 233 of these plasmids by gene content, and found that virulence cargo genes can move between plasmid and chromosome by recombination, while fusion with other plasmids gives some of them many extra resistance genes, which makes infections harder to treat.
+
+**Useful for my Project:** 
+- Lists the cargo genes carried on ColV-like plasmids, which feed my gene shortlist
+- Shows how to build a plasmid dataset: PLSDB and RefSeq, completely sequenced, non-redundant
+- Gives gene detection cutoffs I can start from (BLASTn, 90% identity, 95% alignment length)
+- Warns that most of these virulence genes also exist on the chromosome, which is a limitation for a plasmid-only analysis
+- Warns that source metadata is incomplete (only 143 of 233 plasmids had it)
+
+**Genes mentioned:** See the gene table under Paper 1 (updated with this paper). 
+New rows added: shiF, hlyF, etsABC, ompTp.
+
+  
