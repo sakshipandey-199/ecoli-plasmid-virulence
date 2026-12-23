@@ -9,22 +9,7 @@
 
 **Useful for my Project:** Useful because it groups serum resistance genes (traT, iss, CoIV) and says some iron-uptake genes are on CoIV plasmids.
 
-**Genes mentioned (name | function | plasmid or chromosome?):**
-
-| Gene | Category | Function | Located on | ExPEC groups | Source | To check |
-|------|----------|----------------------|------------|--------------|--------|----------|
-| *traT* | Serum resistance | Inhibition of the classical pathway of complement activity | Plasmid (part of the *tra* operon of the conjugative F plasmid). Also scored as a ColV-like plasmid virulence locus: >84% in clusters 3 and 6, 81% in cluster 4, 19% in cluster 5. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1 and section 5.4.1; Lian et al. 2025, Results | Why is it so rare in cluster 5? |
-| *iss* | Serum resistance | The protection factor against phagocytosis | Both: ColV-like plasmids and chromosomal genomic islands (Lian et al. 2025). Not stated in Sora et al. 2021. | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction and Results | Does the plasmid copy differ from the chromosomal one? |
-| *colV*, *cvaC* (*cvaABC*, *cvi*) | Serum resistance (listed in this category in Sora et al. 2021) | Factor facilitating colonisation | Plasmid: markers of ColV plasmids | NMEC, SEPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction | The two papers disagree: Sora et al. says it helps colonisation, Lian et al. says ColV production does not contribute to virulence. |
-| *iuc* (*iucABCD*, *iutA*), *aer* | Iron uptake (aerobactin) | Siderophore, acquisition of Fe2+ / 3+ in the host system | Both: Plasmid (ColV and ColBM plasmids) and chromosomal genomic islands | UPEC, APEC | Sora et al. 2021, Table 1 and section 5.3.3; Lian et al. 2025, Introduction | Are *iuc* and *aer* the same system? Lian et al. uses *iuc*/*iutA* only. |
-| *iroN* (*iroBCDEN*) | Iron uptake (salmochelin) | Siderophore receptor, use of Fe ions obtained from the body host | Both: Plasmid (ColV and ColBM plasmids) and chromosomal islands. Four intact chromosomal operons were 99.97% similar to a plasmid one, suggesting whole-operon swaps. | UPEC, NMEC, SEPEC, APEC | Sora et al. 2021, Table 1 and section 5.3.2; Lian et al. 2025, Results | How do I tell plasmid copies from chromosomal copies in my data? |
-| *sitABCD* | Iron and manganese uptake | Transportation of Fe, Mn | Both: ColV-like plasmids and chromosomal genomic islands. Four hybrid plasmid/chromosome versions found. | UPEC, APEC | Sora et al. 2021, Table 1; Lian et al. 2025, Introduction and Results | Do hybrid versions affect how I count hits? |
-| *kpsMII* (and *kpsMI-neuA*) | Serum resistance (capsule) | The protection factor against phagocytosis and the spreading factor | Not stated | NMEC, SEPEC | Sora et al. 2021, Table 1 and section 5.4.3; | Plasmid or chromosome? |
-| *ompA* | Serum resistance (outer membrane protein) | Enable intracellular survival, evasion from the body's defence | Not stated | UPEC, NMEC | Sora et al. 2021, Table 1 and section 5.4.2 | Plasmid or chromosome? Not the same as *ompT*. |
-| *shiF* | Iron uptake (aerobactin helper) | Helps with aerobactin secretion. | Both: ColV-like plasmids and chromosomal genomic islands | Not in Table 1 | Lian et al. 2025, Introduction | |
-| *hlyF* | Outer membrane vesicles | Increases the production of outer membrane vesicles. | ColV-like plasmid cargo. Chromosome not stated. | Not in Table 1 | Lian et al. 2025, Introduction | Is it also on the chromosome? |
-| *etsABC* | Transporter | An ABC transporter. | ColV-like plasmid cargo. Chromosome not stated. | Not in Table 1 | Lian et al. 2025, Introduction | What does it transport? |
-| *ompTp* (plasmid copy of *ompT*) | Resistance to host peptides | Plasmid-encoded protease that helped one ExPEC strain resist the human peptide LL-37. | Plasmid copy. Chromosomal copies (*ompT1*, *ompT2*) also exist. | Not in Table 1 | Lian et al. 2025, Results | How do I separate plasmid from chromosomal *ompT* hits? |
+**Genes mentioned:** See [genes.md](genes.md).
 
 **Terms I had to look up:**
 - **Bacteria and classification:** Commensal, Peritrichous flagella, Serogroup, Serotype, Pathotype, IPEC, ExPEC, UPEC, NMEC, SEPEC, APEC, MPEC, EPEC, EHEC, ETEC, EAEC, DAEC, EIEC
@@ -61,8 +46,7 @@ None, as this is a narrative review with no analysis methods of its own. Table 1
 - Warns that most of these virulence genes also exist on the chromosome, which is a limitation for a plasmid-only analysis
 - Warns that source metadata is incomplete (only 143 of 233 plasmids had it)
 
-**Genes mentioned:** See the gene table under Paper 1 (updated with this paper). 
-New rows added: shiF, hlyF, etsABC, ompTp.
+**Genes mentioned:** See [genes.md](genes.md). New rows added from this paper: *shiF*, *hlyF*, *etsABC*, *ompTp*.
 
 **Terms I had to look up:**
 - **Bacteria and classification:** Sequence Type (ST)
