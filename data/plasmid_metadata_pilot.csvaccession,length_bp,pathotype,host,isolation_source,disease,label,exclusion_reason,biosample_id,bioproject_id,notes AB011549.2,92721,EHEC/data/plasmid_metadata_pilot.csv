@@ -1,5 +1,5 @@
 accession,length_bp,pathotype,host,isolation_source,disease,label,exclusion_reason,biosample_id,bioproject_id,notes
-AB011549.2,92721,EHEC/STEC,*Homo sapiens*,human intestinal microflora (feces from patient during Sakai outbreak),HUS; hemorrhagic colitis,exclude,intestinal pathotype,SAMN01911278,PRJNA226,
+AB011549.2,92721,EHEC/STEC, *Homo sapiens* ,human intestinal microflora (feces from patient during Sakai outbreak),HUS; hemorrhagic colitis,exclude,intestinal pathotype,SAMN01911278,PRJNA226,
 AP019704.1,92337,missing,*Homo sapiens*,missing,bloody diarrhea,exclude,intestinal disease,SAMD00166592,PRJDB8147,
 AP019709.1,86874,missing,*Homo sapiens*,missing,HUS; bloody diarrhea,exclude,intestinal disease,SAMD00166594,PRJDB8147,
 AP024132.2,148267,missing,*Homo sapiens*,missing,meningitis,pathogenic-source,,SAMD00254951,PRJDB5579,
