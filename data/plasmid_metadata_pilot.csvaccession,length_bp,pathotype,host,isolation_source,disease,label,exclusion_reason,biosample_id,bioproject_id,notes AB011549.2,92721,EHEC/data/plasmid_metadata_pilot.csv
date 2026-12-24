@@ -1,0 +1,26 @@
+accession,length_bp,pathotype,host,isolation_source,disease,label,exclusion_reason,biosample_id,bioproject_id,notes
+AB011549.2,92721,EHEC/STEC,*Homo sapiens*,human intestinal microflora (feces from patient during Sakai outbreak),HUS; hemorrhagic colitis,exclude,intestinal pathotype,SAMN01911278,PRJNA226,
+AP019704.1,92337,missing,*Homo sapiens*,missing,bloody diarrhea,exclude,intestinal disease,SAMD00166592,PRJDB8147,
+AP019709.1,86874,missing,*Homo sapiens*,missing,HUS; bloody diarrhea,exclude,intestinal disease,SAMD00166594,PRJDB8147,
+AP024132.2,148267,missing,*Homo sapiens*,missing,meningitis,pathogenic-source,,SAMD00254951,PRJDB5579,
+AP024472.1,81949,missing,*Homo sapiens*,missing,HUS,exclude,HUS assumed STEC-associated,SAMD00275672,PRJDB8147,
+AP024695.1,147070,missing,*Homo sapiens*,not applicable,none,unclear,no health information,SAMD00317523,PRJDB11569,
+AP026457.1,76859,missing,missing,missing,none,unclear,no host or source information,SAMD00510747,PRJDB13833,sample type whole organism
+AP026448.1,138779,missing,missing,missing,none,unclear,no host or source information,SAMD00510745,PRJDB13833,sample type whole organism
+AP026744.1,61055,STEC,*Homo sapiens*,feces,diarrhea; bloody diarrhea,exclude,intestinal pathotype,SAMD00522975,PRJDB8147,
+AP026740.1,76555,STEC,*Homo sapiens*,feces,bloody diarrhea; HUS,exclude,intestinal pathotype,SAMD00522970,PRJDB8147,
+AP026532.1,101720,missing,missing,missing,none,unclear,no host or source information,SAMD00510839,PRJDB13833,sample type whole organism
+AP027405.1,52834,missing,*Sus scrofa*,feces,none,exclude,animal host,SAMD00585615,PRJDB15400,kept to show that the PLSDB filter let animal hosts through
+AP027468.1,293632,missing,*Homo sapiens*,feces,none,unclear,no health information,SAMD00562616,PRJDB14867,very large; confirm it is a plasmid
+CP022610.1,137128,UPEC,*Homo sapiens*,woman with cystitis,cystitis,pathogenic-source,,SAMN07376260,PRJNA395376,
+CP025968.1,135437,missing,*Homo sapiens*,stool,ETEC gastroenteritis,exclude,intestinal pathotype,SAMN07947671,PRJNA416134,
+CP034396.1,134635,missing,*Homo sapiens*,urine,urinary tract infection,pathogenic-source,,SAMN10531472,PRJNA508823,
+CP042619.1,100041,missing,*Sus scrofa domesticus*,missing,none,exclude,animal host,SAMN12500848,PRJNA558860,kept to show that the PLSDB filter let animal hosts through
+CP043012.1,103252,missing,*Homo sapiens*,feces,HUS,exclude,HUS assumed STEC-associated,SAMN12598951,PRJNA315192,
+CP044348.1,94752,missing,*Homo sapiens*,healthy human (stool),none,commensal-source,,SAMN12789774,PRJNA566431,
+CP048854.1,123784,missing,*Homo sapiens*,urine,pyelonephritis,pathogenic-source,,SAMN09405653,PRJNA592372;PRJNA514245;PRJNA475142,shares PRJNA592372 with CP048858.1
+CP048858.1,113819,missing,*Homo sapiens*,blood,urosepsis,pathogenic-source,,SAMN13423075,PRJNA592372,
+CP054240.1,27006,missing,*Homo sapiens*,bone infection of foot,focal infection,pathogenic-source,,SAMN15006798,PRJNA634765,
+CP054320.1,42440,missing,*Homo sapiens*,rectal swab from healthy college student,none,commensal-source,,SAMN14609796,PRJNA624897,same BioProject as the next two
+CP054336.1,142873,missing,*Homo sapiens*,rectal swab from healthy college student,none,commensal-source,,SAMN14609780,PRJNA624897,same BioProject as the previous and next
+CP054455.1,140765,missing,*Homo sapiens*,rectal swab from healthy college student,none,commensal-source,,SAMN14943541,PRJNA624897,same BioProject as the previous two
