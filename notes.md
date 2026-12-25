@@ -1,5 +1,5 @@
 # Project Notes
-**Related files:** [genes.md](genes.md) (gene table), [glossary.md](glossary.md), [group_definitions.md](group_definitions.md)
+**Related files:** [genes.md](genes.md) (gene table), [glossary.md](glossary.md), [group_definitions.md](group_definitions.md), [pilot metadata](data/plasmid_metadata_pilot.csv)
 
 ## Paper 1
 **Citation:** Sora et al. 2021, "Extraintestinal Pathogenic *Escherichia coli*: Virulence Factors and Antibiotic Resistance", Pathogens 10:1355
@@ -72,7 +72,12 @@ None, as this is a narrative review with no analysis methods of its own. Table 1
 - How should I handle chromosomal copies of the same genes in my limitations?
 - What identity and coverage cutoffs should I use, and how do I justify them?
 - What do clusters 3 and 6 (ColV) have that clusters 4 and 5 (ColM) lack?
- 
+
+ ## Log
+
+**23 Dec 2026:** Hand-labelled a pilot of 25 *E. coli* plasmid records. Set the rules for intestinal pathotypes, healthy hosts and independence (see group_definitions.md).
+
+**25 Dec 2026:** Downloaded the full PLSDB table as plsdb_summary.csv (data version 2024_05_31_v2, 72,556 entries). Kept it out of the repo because of its size. Loaded it in Colab for Phase 1 filtering and labelling.
 
 
 
