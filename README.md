@@ -60,4 +60,15 @@ Comparing virulence and serum-resistance genes on plasmids from pathogenic vs co
 | After one per BioSample | (number) | (number) | (number) |
 | After cap of 5 per BioProject | (number) | (number) | (number) |
 
-**File:** plsdb.csv, the full PLSDB table (72,556 entries). It is not uploaded to this repository because of its size. To reproduce, download the full table from the PLSDB Download page (data version 2024_05_31_v2).
+**File:** plsdb_summary.csv, the full PLSDB table (72,556 entries). It is not uploaded to this repository because of its size. To reproduce, download the full table from the PLSDB Download page (data version 2024_05_31_v2).
+
+## Files
+
+- [notes.md](notes.md): reading notes on the two key papers
+- [glossary.md](glossary.md): terms used in the project
+- [genes.md](genes.md): gene table merged from both papers
+- [group_definitions.md](group_definitions.md): rules for labelling and selecting plasmids
+- [data/plasmid_metadata_pilot.csv](data/plasmid_metadata_pilot.csv): hand-labelled pilot of 25 *E. coli* plasmid records
+- data/plasmid_metadata_selected.csv: final plasmids used in the analysis (to be added)
+- notebooks/: Colab notebooks for filtering, gene detection and analysis (to be added)
+- figures/: plots (to be added)
