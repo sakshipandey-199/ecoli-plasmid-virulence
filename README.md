@@ -48,3 +48,12 @@ Comparing virulence and serum-resistance genes on plasmids from pathogenic vs co
 - Phase 2-3, download plasmids and detect genes: week of 28 Dec
 - Phase 4-5, analysis and plots: week of 4 Jan
 - Phase 6, write-up and cleanup: week of 11 Jan
+
+| Step | Pathogenic-source | Commensal-source | Total |
+|------|-------------------|------------------|-------|
+| All PLSDB entries | | | 72,556 |
+| Escherichia coli | | | 14,262 |
+| Human host, length over 20 kb | | | (number) |
+| Labelled (excluding unclear and exclude) | (number) | (number) | (number) |
+| After one per BioSample | (number) | (number) | (number) |
+| After cap of 5 per BioProject | (number) | (number) | (number) |
