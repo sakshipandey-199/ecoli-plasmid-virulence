@@ -1,5 +1,5 @@
 # Project Notes
-**Related files:** [genes.md](genes.md) (gene table), [glossary.md](glossary.md), [group_definitions.md](group_definitions.md), [pilot metadata](data/plasmid_metadata_pilot.csv)
+**Related files:** [genes.md](genes.md) (gene table), [glossary.md](glossary.md), [group_definitions.md](group_definitions.md), [pilot metadata](data/plasmid_metadata_pilot.csvaccession)
 
 ## Paper 1
 **Citation:** Sora et al. 2021, "Extraintestinal Pathogenic *Escherichia coli*: Virulence Factors and Antibiotic Resistance", Pathogens 10:1355
