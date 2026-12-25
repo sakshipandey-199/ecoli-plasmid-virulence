@@ -49,6 +49,8 @@ Comparing virulence and serum-resistance genes on plasmids from pathogenic vs co
 - Phase 4-5, analysis and plots: week of 4 Jan
 - Phase 6, write-up and cleanup: week of 11 Jan
 
+## Data Filtering
+
 | Step | Pathogenic-source | Commensal-source | Total |
 |------|-------------------|------------------|-------|
 | All PLSDB entries | | | 72,556 |
@@ -57,3 +59,5 @@ Comparing virulence and serum-resistance genes on plasmids from pathogenic vs co
 | Labelled (excluding unclear and exclude) | (number) | (number) | (number) |
 | After one per BioSample | (number) | (number) | (number) |
 | After cap of 5 per BioProject | (number) | (number) | (number) |
+
+**File:** plsdb.csv, the full PLSDB table (72,556 entries). It is not uploaded to this repository because of its size. To reproduce, download the full table from the PLSDB Download page (data version 2024_05_31_v2).
